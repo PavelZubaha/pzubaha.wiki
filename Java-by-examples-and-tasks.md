@@ -10,5 +10,7 @@
      <li>HTTP, Servlet, JSP</li>
      <li>I/O, NIO, sockets</li>
      <li>GC, reference type(weak, ...)</li>
+     <li>Hibernate</li>
+     <li>Spring</li>
  </ol>
 </h2>
